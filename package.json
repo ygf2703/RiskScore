@@ -1,0 +1,15 @@
+{
+  "name": "riskscore-netlify",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "echo \"Static HTML app - no build required\"",
+    "dev": "netlify dev"
+  },
+  "dependencies": {
+    "busboy": "^1.6.0"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.38.1"
+  }
+}
